@@ -1,0 +1,38 @@
+# BULLZYE Backend Requirements
+# Bulls Eye Your Profits - AI Trading Assistant
+
+# Core Framework
+flask==2.3.3
+flask-cors==4.0.0
+flask-sqlalchemy==3.0.5
+flask-jwt-extended==4.5.3
+
+# Database
+sqlalchemy==2.0.21
+sqlite3
+
+# Data & APIs
+yfinance==0.2.22
+requests==2.31.0
+pandas==2.1.1
+numpy==1.25.2
+
+# AI Integration
+anthropic==0.3.11
+
+# Background Tasks
+apscheduler==3.10.4
+
+# Security
+werkzeug==2.3.7
+bcrypt==4.0.1
+
+# Utilities
+python-dotenv==1.0.0
+pytz==2023.3
+
+# Optional: PostgreSQL (for production)
+# psycopg2-binary==2.9.7
+
+# Optional: Redis (for caching)
+# redis==5.0.0

@@ -1,0 +1,6 @@
+FROM python:3.10-slim
+WORKDIR /app
+COPY backend/requirements_prod.txt .
+RUN pip install -r requirements_prod.txt
+COPY backend /app
+CMD ["uvicorn", "app_prod:asgi_app", "--host", "0.0.0.0", "--port", "5000"]
